@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-11-25 by International Monetary Fund — 69 rates, first 60 shown. Updated 2026-11-26.</summary>
+<summary>Table as text: published 2026-11-25 by International Monetary Fund (the API currently flags this table as stale) — 69 rates, first 60 shown. Updated 2026-11-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
