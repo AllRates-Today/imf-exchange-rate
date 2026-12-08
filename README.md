@@ -32,41 +32,65 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-04 by International Monetary Fund — 31 rates. Updated 2026-12-05.</summary>
+<summary>Table as text: published 2026-12-07 by International Monetary Fund — 55 rates. Updated 2026-12-08.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | XDR | reference | 0.49465 |
-| BND | XDR | reference | 0.578301 |
-| BRL | XDR | reference | 0.131572 |
-| BWP | XDR | reference | 0.0536295 |
-| CAD | XDR | reference | 0.526993 |
-| CHF | XDR | reference | 0.877704 |
-| CLP | XDR | reference | 0.000729963 |
-| CNY | XDR | reference | 0.112278 |
-| CZK | XDR | reference | 0.0331584 |
-| DKK | XDR | reference | 0.108256 |
-| DZD | XDR | reference | 0.00540293 |
-| EUR | XDR | reference | 0.809011 |
-| GBP | XDR | reference | 0.969712 |
-| ILS | XDR | reference | 0.227595 |
-| INR | XDR | reference | 0.00805019 |
-| JPY | XDR | reference | 0.004654 |
-| KRW | XDR | reference | 0.000567006 |
-| MUR | XDR | reference | 0.0159778 |
-| MXN | XDR | reference | 0.0379388 |
-| MYR | XDR | reference | 0.178741 |
-| NOK | XDR | reference | 0.0752673 |
-| NZD | XDR | reference | 0.403307 |
-| PEN | XDR | reference | 0.215668 |
-| PHP | XDR | reference | 0.0116835 |
-| PLN | XDR | reference | 0.18191 |
-| SEK | XDR | reference | 0.0720017 |
-| SGD | XDR | reference | 0.578301 |
-| THB | XDR | reference | 0.0220337 |
-| TTD | XDR | reference | 0.111161 |
-| USD | XDR | reference | 0.749015 |
-| UYU | XDR | reference | 0.0181654 |
+| AED | XDR | reference | 0.203454 |
+| AUD | USD | reference | 0.6578 |
+| AUD | XDR | reference | 0.491498 |
+| BND | XDR | reference | 0.576664 |
+| BWP | USD | reference | 0.0719 |
+| BWP | XDR | reference | 0.0537225 |
+| CHF | XDR | reference | 0.877852 |
+| CLP | XDR | reference | 0.00072129 |
+| CNY | XDR | reference | 0.112075 |
+| CZK | XDR | reference | 0.033291 |
+| DKK | XDR | reference | 0.108628 |
+| DZD | XDR | reference | 0.00538688 |
+| EUR | USD | reference | 1.0865 |
+| EUR | XDR | reference | 0.811815 |
+| GBP | USD | reference | 1.29995 |
+| GBP | XDR | reference | 0.971302 |
+| ILS | XDR | reference | 0.227177 |
+| INR | XDR | reference | 0.00806126 |
+| JPY | XDR | reference | 0.00464753 |
+| KRW | XDR | reference | 0.000567209 |
+| KWD | XDR | reference | 2.41416 |
+| MUR | XDR | reference | 0.0160024 |
+| MYR | XDR | reference | 0.178902 |
+| NZD | USD | reference | 0.5379 |
+| NZD | XDR | reference | 0.40191 |
+| OMR | XDR | reference | 1.94326 |
+| PEN | XDR | reference | 0.215079 |
+| PLN | XDR | reference | 0.182601 |
+| QAR | XDR | reference | 0.20527 |
+| SAR | XDR | reference | 0.199249 |
+| SGD | XDR | reference | 0.576664 |
+| TTD | XDR | reference | 0.110719 |
+| USD | AED | reference | 3.6725 |
+| USD | BND | reference | 1.2957 |
+| USD | CHF | reference | 0.85115 |
+| USD | CLP | reference | 1035.9 |
+| USD | CNY | reference | 6.6668 |
+| USD | CZK | reference | 22.444 |
+| USD | DKK | reference | 6.8784 |
+| USD | DZD | reference | 138.7044 |
+| USD | ILS | reference | 3.289 |
+| USD | INR | reference | 92.6882 |
+| USD | JPY | reference | 160.77 |
+| USD | KRW | reference | 1317.3 |
+| USD | KWD | reference | 0.3095 |
+| USD | MUR | reference | 46.692 |
+| USD | MYR | reference | 4.1765 |
+| USD | OMR | reference | 0.3845 |
+| USD | PEN | reference | 3.474 |
+| USD | PLN | reference | 4.0919 |
+| USD | QAR | reference | 3.64 |
+| USD | SAR | reference | 3.75 |
+| USD | SGD | reference | 1.2957 |
+| USD | TTD | reference | 6.7485 |
+| USD | XDR | reference | 0.747184 |
 
 </details>
 
