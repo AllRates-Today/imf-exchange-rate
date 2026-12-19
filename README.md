@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-18 by International Monetary Fund — 53 rates. Updated 2026-12-18.</summary>
+<summary>Table as text: published 2026-12-18 by International Monetary Fund — 61 rates, first 60 shown. Updated 2026-12-19.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -42,6 +42,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | BRL | XDR | reference | 0.132451 |
 | BWP | USD | reference | 0.0711 |
 | BWP | XDR | reference | 0.0534911 |
+| CAD | XDR | reference | 0.521514 |
 | CHF | XDR | reference | 0.867106 |
 | CLP | XDR | reference | 0.000742901 |
 | CNY | XDR | reference | 0.112235 |
@@ -57,6 +58,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | JPY | XDR | reference | 0.0046642 |
 | KRW | XDR | reference | 0.000557327 |
 | MUR | XDR | reference | 0.0157562 |
+| MXN | XDR | reference | 0.0374433 |
 | MYR | XDR | reference | 0.180179 |
 | NOK | XDR | reference | 0.0752614 |
 | NZD | USD | reference | 0.53535 |
@@ -67,8 +69,10 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | SEK | XDR | reference | 0.0713729 |
 | SGD | XDR | reference | 0.578364 |
 | THB | XDR | reference | 0.0220426 |
+| TTD | XDR | reference | 0.111394 |
 | USD | BND | reference | 1.3008 |
 | USD | BRL | reference | 5.6801 |
+| USD | CAD | reference | 1.4426 |
 | USD | CHF | reference | 0.86764 |
 | USD | CLP | reference | 1012.7 |
 | USD | CNY | reference | 6.7032 |
@@ -80,6 +84,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | JPY | reference | 161.3 |
 | USD | KRW | reference | 1349.9 |
 | USD | MUR | reference | 47.7487 |
+| USD | MXN | reference | 20.0927 |
 | USD | MYR | reference | 4.1755 |
 | USD | NOK | reference | 9.9963 |
 | USD | PEN | reference | 3.468 |
@@ -88,11 +93,13 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | SEK | reference | 10.54092 |
 | USD | SGD | reference | 1.3008 |
 | USD | THB | reference | 34.131 |
+| USD | TTD | reference | 6.7538 |
+| USD | UYU | reference | 41.524 |
 | USD | XDR | reference | 0.752336 |
 
 </details>
 
-Source: [Official rates published by IMF, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/imf/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
+[Full table on the International Monetary Fund rates page](https://allratestoday.com/central-bank-rates-api/imf/) · Source: [Official rates published by IMF, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/imf/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
