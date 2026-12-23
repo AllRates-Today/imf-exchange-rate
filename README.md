@@ -32,74 +32,46 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-22 by International Monetary Fund — 71 rates, first 60 shown. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-23 by International Monetary Fund — 32 rates. Updated 2026-12-23.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | XDR | reference | 0.204955 |
-| AUD | USD | reference | 0.6483 |
-| AUD | XDR | reference | 0.487973 |
-| BND | XDR | reference | 0.578197 |
-| BRL | XDR | reference | 0.132917 |
-| BWP | USD | reference | 0.071 |
-| BWP | XDR | reference | 0.0534415 |
-| CAD | XDR | reference | 0.524637 |
-| CHF | XDR | reference | 0.87023 |
-| CLP | XDR | reference | 0.00074849 |
-| CNY | XDR | reference | 0.1122 |
-| CZK | XDR | reference | 0.032935 |
-| DKK | XDR | reference | 0.107633 |
-| DZD | XDR | reference | 0.00538006 |
-| EUR | USD | reference | 1.069 |
-| EUR | XDR | reference | 0.804633 |
-| GBP | USD | reference | 1.27925 |
-| GBP | XDR | reference | 0.962888 |
-| ILS | XDR | reference | 0.225832 |
-| INR | XDR | reference | 0.00812405 |
-| JPY | XDR | reference | 0.00465749 |
-| KRW | XDR | reference | 0.00056289 |
-| KWD | XDR | reference | 2.42727 |
-| MUR | XDR | reference | 0.0157619 |
-| MXN | XDR | reference | 0.0377027 |
-| MYR | XDR | reference | 0.17992 |
-| NOK | XDR | reference | 0.0758446 |
-| NZD | USD | reference | 0.53735 |
-| NZD | XDR | reference | 0.404462 |
-| OMR | XDR | reference | 1.9576 |
-| PEN | XDR | reference | 0.216916 |
-| PHP | XDR | reference | 0.0117232 |
-| PLN | XDR | reference | 0.182026 |
-| QAR | XDR | reference | 0.206785 |
-| SAR | XDR | reference | 0.200719 |
-| SEK | XDR | reference | 0.071488 |
-| SGD | XDR | reference | 0.578197 |
-| THB | XDR | reference | 0.0220435 |
-| TTD | XDR | reference | 0.111306 |
+| AUD | USD | reference | 0.6487 |
+| BWP | USD | reference | 0.0707 |
+| EUR | USD | reference | 1.0678 |
+| GBP | USD | reference | 1.2757 |
+| NZD | USD | reference | 0.53885 |
 | USD | AED | reference | 3.6725 |
-| USD | BND | reference | 1.3018 |
-| USD | BRL | reference | 5.6629 |
-| USD | CAD | reference | 1.4347 |
-| USD | CHF | reference | 0.86494 |
-| USD | CLP | reference | 1005.62 |
-| USD | CNY | reference | 6.70851 |
-| USD | CZK | reference | 22.854 |
-| USD | DKK | reference | 6.9932 |
-| USD | DZD | reference | 139.905 |
-| USD | ILS | reference | 3.333 |
-| USD | INR | reference | 92.6505 |
-| USD | JPY | reference | 161.61 |
-| USD | KRW | reference | 1337.2 |
+| USD | BND | reference | 1.3016 |
+| USD | CHF | reference | 0.86623 |
+| USD | CLP | reference | 1010.87 |
+| USD | CNY | reference | 6.70421 |
+| USD | CZK | reference | 22.915 |
+| USD | DKK | reference | 7.0009 |
+| USD | DZD | reference | 139.8989 |
+| USD | ILS | reference | 3.308 |
+| USD | INR | reference | 92.9061 |
+| USD | JPY | reference | 161.6 |
+| USD | KRW | reference | 1337.6 |
 | USD | KWD | reference | 0.3101 |
-| USD | MUR | reference | 47.7543 |
-| USD | MXN | reference | 19.964 |
-| USD | MYR | reference | 4.1835 |
-| USD | NOK | reference | 9.9242 |
+| USD | MUR | reference | 47.9222 |
+| USD | MYR | reference | 4.1745 |
+| USD | NOK | reference | 9.9504 |
 | USD | OMR | reference | 0.3845 |
-| USD | PEN | reference | 3.47 |
+| USD | PEN | reference | 3.486 |
+| USD | PHP | reference | 64.24 |
+| USD | PLN | reference | 4.1542 |
+| USD | QAR | reference | 3.64 |
+| USD | SAR | reference | 3.75 |
+| USD | SEK | reference | 10.51086 |
+| USD | SGD | reference | 1.3016 |
+| USD | THB | reference | 34.104 |
+| USD | TTD | reference | 6.7634 |
+| USD | UYU | reference | 41.363 |
 
 </details>
 
-[Full table on the International Monetary Fund rates page](https://allratestoday.com/central-bank-rates-api/imf/) · Source: [Official rates published by IMF, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/imf/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
+Source: [Official rates published by IMF, served by AllRatesToday](https://allratestoday.com/central-bank-rates-api/imf/). Rates are as printed by the international organisation; AllRatesToday is not affiliated with it.
 <!-- daily-table:end -->
 
 ## 📦 Installation
