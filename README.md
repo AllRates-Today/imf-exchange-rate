@@ -32,7 +32,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by International Monetary Fund — 32 rates. Updated 2026-12-23.</summary>
+<summary>Table as text: published 2026-12-23 by International Monetary Fund — 33 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
@@ -43,6 +43,7 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | NZD | USD | reference | 0.53885 |
 | USD | AED | reference | 3.6725 |
 | USD | BND | reference | 1.3016 |
+| USD | CAD | reference | 1.4377 |
 | USD | CHF | reference | 0.86623 |
 | USD | CLP | reference | 1010.87 |
 | USD | CNY | reference | 6.70421 |
