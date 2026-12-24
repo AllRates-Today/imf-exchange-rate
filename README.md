@@ -32,43 +32,39 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-23 by International Monetary Fund — 33 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-24 by International Monetary Fund — 29 rates. Updated 2026-12-24.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | USD | reference | 0.6487 |
-| BWP | USD | reference | 0.0707 |
-| EUR | USD | reference | 1.0678 |
-| GBP | USD | reference | 1.2757 |
-| NZD | USD | reference | 0.53885 |
+| AUD | USD | reference | 0.6519 |
+| BWP | USD | reference | 0.0709 |
+| EUR | USD | reference | 1.0695 |
+| GBP | USD | reference | 1.2781 |
+| NZD | USD | reference | 0.5379 |
 | USD | AED | reference | 3.6725 |
-| USD | BND | reference | 1.3016 |
-| USD | CAD | reference | 1.4377 |
-| USD | CHF | reference | 0.86623 |
-| USD | CLP | reference | 1010.87 |
-| USD | CNY | reference | 6.70421 |
-| USD | CZK | reference | 22.915 |
-| USD | DKK | reference | 7.0009 |
-| USD | DZD | reference | 139.8989 |
-| USD | ILS | reference | 3.308 |
-| USD | INR | reference | 92.9061 |
-| USD | JPY | reference | 161.6 |
-| USD | KRW | reference | 1337.6 |
+| USD | BND | reference | 1.299 |
+| USD | BRL | reference | 5.6772 |
+| USD | CAD | reference | 1.4339 |
+| USD | CHF | reference | 0.86505 |
+| USD | CLP | reference | 1017.05 |
+| USD | CNY | reference | 6.6809 |
+| USD | DZD | reference | 139.9521 |
+| USD | ILS | reference | 3.309 |
+| USD | INR | reference | 92.8311 |
+| USD | JPY | reference | 161.81 |
+| USD | KRW | reference | 1338.2 |
 | USD | KWD | reference | 0.3101 |
-| USD | MUR | reference | 47.9222 |
-| USD | MYR | reference | 4.1745 |
-| USD | NOK | reference | 9.9504 |
+| USD | MUR | reference | 47.8502 |
+| USD | MXN | reference | 19.851 |
+| USD | MYR | reference | 4.1515 |
 | USD | OMR | reference | 0.3845 |
-| USD | PEN | reference | 3.486 |
-| USD | PHP | reference | 64.24 |
-| USD | PLN | reference | 4.1542 |
+| USD | PEN | reference | 3.489 |
 | USD | QAR | reference | 3.64 |
 | USD | SAR | reference | 3.75 |
-| USD | SEK | reference | 10.51086 |
-| USD | SGD | reference | 1.3016 |
-| USD | THB | reference | 34.104 |
-| USD | TTD | reference | 6.7634 |
-| USD | UYU | reference | 41.363 |
+| USD | SGD | reference | 1.299 |
+| USD | THB | reference | 34.012 |
+| USD | TTD | reference | 6.7476 |
+| USD | UYU | reference | 41.3 |
 
 </details>
 
