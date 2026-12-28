@@ -32,15 +32,43 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-24 by International Monetary Fund — 29 rates. Updated 2026-12-24.</summary>
+<summary>Table as text: published 2026-12-24 by International Monetary Fund — 59 rates. Updated 2026-12-28.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
+| AED | XDR | reference | 0.204935 |
 | AUD | USD | reference | 0.6519 |
+| AUD | XDR | reference | 0.490636 |
+| BND | XDR | reference | 0.579387 |
+| BRL | XDR | reference | 0.13257 |
 | BWP | USD | reference | 0.0709 |
+| BWP | XDR | reference | 0.053361 |
+| CAD | XDR | reference | 0.524879 |
+| CHF | XDR | reference | 0.870035 |
+| CLP | XDR | reference | 0.000740007 |
+| CNY | XDR | reference | 0.112653 |
+| DZD | XDR | reference | 0.00537773 |
 | EUR | USD | reference | 1.0695 |
+| EUR | XDR | reference | 0.804931 |
 | GBP | USD | reference | 1.2781 |
+| GBP | XDR | reference | 0.961929 |
+| ILS | XDR | reference | 0.227448 |
+| INR | XDR | reference | 0.00810746 |
+| JPY | XDR | reference | 0.00465128 |
+| KRW | XDR | reference | 0.000562415 |
+| KWD | XDR | reference | 2.42704 |
+| MUR | XDR | reference | 0.0157288 |
+| MXN | XDR | reference | 0.0379137 |
+| MYR | XDR | reference | 0.18129 |
 | NZD | USD | reference | 0.5379 |
+| NZD | XDR | reference | 0.404836 |
+| OMR | XDR | reference | 1.95741 |
+| PEN | XDR | reference | 0.215713 |
+| QAR | XDR | reference | 0.206765 |
+| SAR | XDR | reference | 0.2007 |
+| SGD | XDR | reference | 0.579387 |
+| THB | XDR | reference | 0.0221282 |
+| TTD | XDR | reference | 0.11154 |
 | USD | AED | reference | 3.6725 |
 | USD | BND | reference | 1.299 |
 | USD | BRL | reference | 5.6772 |
@@ -65,6 +93,8 @@ The image is rendered live from the keyless endpoint, so it follows the internat
 | USD | THB | reference | 34.012 |
 | USD | TTD | reference | 6.7476 |
 | USD | UYU | reference | 41.3 |
+| USD | XDR | reference | 0.752624 |
+| UYU | XDR | reference | 0.0182233 |
 
 </details>
 
